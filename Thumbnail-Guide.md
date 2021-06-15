@@ -5,6 +5,8 @@ Sadly a lot of clippers make little effort to make good-looking thumbnails. Hope
 
 Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use photoshop, but the general ideas apply to any image editing software.
 
+# Getting started
+
 ## 1. Get images
 
 Before you start working on anything, you have to get image assets. Here I'll explain how/where to get images for creating thumbnails.
@@ -18,7 +20,11 @@ For Nijisanji, you can get transparent images of all livers on the official memb
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/rightclick_nijisanji_website.png]]
 
-Now you get an 844px wide image. Then remove the ?w=844 at the end of the URL and hit enter. Now you get a bit bigger image (1000px wide as of now).
+Now you get an 844px wide image. Then remove the ?w=844 at the end of the URL and hit enter. 
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/url_width.png]]
+
+Now you get a bit bigger image (1000px wide as of now).
 Also I happen to run a twitter account that posts Nijisanji avatar images
 For Hololive, you can get some on the official website (some of the full-body images are transparent, the others are not for some reason).
 
