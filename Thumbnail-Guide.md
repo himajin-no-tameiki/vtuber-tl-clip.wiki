@@ -3,20 +3,33 @@ Creating a good thumbnail is not a trivial task. When you make one for the first
 
 Sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
 
-Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use photoshop, but the general ideas apply to any image editing software.
+Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use an amazing free clone called [Photopea](https://www.photopea.com/). The general ideas apply to any image editing software as well.
 
 # Getting started
 
 ## 1. Get images
 
-Before you start working on anything, you have to get image assets. Here I'll explain how/where to get images for creating thumbnails.
+Before you start working on anything, you have to get image assets that you wanna use in the thumbnail. Here I'll explain how/where to get images for creating thumbnails.
 
 ### Vtuber avatar images
 
-Vtuber avatars can be tricky to get because they might not be available in a transparent (png) format.
+Avatar images can be tricky to get and also most of them are not in a transparent (png) format. There are mainly three sources to get them from:
 
-There are mainly two ways to get:
-For Nijisanji, you can get transparent images of all livers on the official member pages. The face expressions on those images are kinda boring but they're quite high-res and very easy to get. One little trick specific to their website is that you can modify the image URL to get an image of a bit better resolution, in the following way: First, right click an liver image and open it in a new tab.
+- Official websites
+  * Often in png format but limited
+- Streams
+  * Pause the stream, go into the fullscreen mode, and then take a screenshot
+  * 
+  * On Windows, there's a handy keyboard shortcut (`Win + Shift + S`) for capturing a specific region of the screen
+  * Best source if you want a specific face expression, though you have to manually remove the background (新衣装 (new outfit reveal) streams are a good source because they often show them on a green background). Make sure to set the video quality to the highest available before you screen-capture (Even if it's already the highest, YT often shows a lower res until you explicitly choose the highest).
+- Official tweets
+  * Sometimes png, but mostly jpg that you have to remove the background. Usually have a high resolution.
+
+#### Nijisanji website
+
+For Nijisanji, you can get transparent images of all livers on the official member pages. The face expressions on those images are kinda boring but they're quite high-res and very easy to get.
+
+One little trick specific to their website is that you can modify the image URL to get an image of a bit better resolution, in the following way: First, right click an liver image and open it in a new tab.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/rightclick_nijisanji_website.png]]
 
@@ -25,8 +38,12 @@ Now you get an 844px wide image. Then remove the ?w=844 at the end of the URL a
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/url_width.png]]
 
 Now you get a bit bigger image (1000px wide as of now).
-Also I happen to run a twitter account that posts Nijisanji avatar images
-For Hololive, you can get some on the official website (some of the full-body images are transparent, the others are not for some reason).
+
+On a side note, I happen to run [a twitter account](https://twitter.com/NijisanjiAssets) that posts Nijisanji avatar images including transparent ones that I edited manually.
+
+### Fanarts
+
+DO NOT USE FANARTS WITHOUT PERMISSION. You MUST ask the artist if you can use it in your thumbnail, unless of course they allow it explicitly. It doesn't matter if your channel is monetized or not.
 
 ### General image assets
 There are several websites that offer stock images for free without any attribution requirements:
@@ -40,6 +57,11 @@ There are several websites that offer stock images for free without any attribut
 👇 This website kindly offers high quality textures for free. It even has a [yt channel](https://www.youtube.com/channel/UCBxd0ZwoptXc676LSaxCP5Q) that explains how to creatively use these textures (I actually find the channel really useful).
 
 * Texturelabs: https://texturelabs.org/
+
+## Removing background
+
+Skip this step if you have transparent avatar images or you don't need to remove the background. There are several ways to do it depending on the background. These videos are helpful:
+- a
 
 # Fixing a bad thumbnail
 Let's take a look at an typical (made-up) example of bad thumbnails. It has a screencap of the original stream on the background and a title text on it. Ars is cute.
