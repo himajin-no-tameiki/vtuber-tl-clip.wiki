@@ -73,10 +73,19 @@ What I usually do is:
 ## 3. Compositing
 
 This is the most important step, though there are no "steps" to follow. There are many ways to put things together so use your creativity to create a great thumbnail. If you have no idea, try mimicking thumbnails created by other clippers. Here are some examples of channels that I think have good thumbnails.
-- kiri: https://www.youtube.com/channel/UC6tQJkSjDXB0Mg8jJwaBI3Q
-- shimobe sub: https://www.youtube.com/channel/UCQgCB8g7Ed6Tmy1P7bEZxGQ
-- yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ
-- and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ
+- NIJISANJI English Official: https://www.youtube.com/channel/UC-JSeFfovhNsEhftt1WHMvg (simple yet effective)
+- kiri: https://www.youtube.com/channel/UC6tQJkSjDXB0Mg8jJwaBI3Q (clean and eye-pleasing)
+- shimobe sub: https://www.youtube.com/channel/UCQgCB8g7Ed6Tmy1P7bEZxGQ (pop, eye-catching)
+- yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ (memey, eye-catching)
+- and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ (messy (lol))
+
+There are two basic rules to make a good-looking thumbnail; simplicity, and separation.
+
+### Simplicity
+When you browse through videos on YT, most people spend only a few seconds, or even less than a second on looking at each thumbnail. We are lazy and ignore details. The whole point of a thumbnail is to convey what the video is about. So keep it simple.
+
+### Separation
+You have to design the thumbnail in a way that draws viewers' attention to the important parts. Don't make them blend in with the background, make them **stand out**. There are many ways to make things stand out like using outlines, drop shadows, making contrast between subjects and the bg in terms of color, brightness, etc.
 
 # Common mistakes and how to fix them
 Let's take a look at an typical (made-up) example of bad thumbnails. It has a screencap of the original stream on the background and a title text on it. Ars is cute.
@@ -104,20 +113,6 @@ There are numerous ways to make contrast, but one easy way to 
 
 # General Tips
 
-There are three important aspects to make a good-looking thumbnail; simplicity, contrast, and color scheme. I'll explain them in order, though they are not mutually exclusive.
-
-## Simplicity
-When you browse through videos on YT, most people spend only a few seconds, or even less than a second on looking at each thumbnail. We are lazy and ignore details. The whole point of a thumbnail is to convey what the video is about. So keep it simple.
-However, simple doesn't mean easy to make, unfortunately. It is so easy to make an ugly or boring picture if you're not careful. You have to carefully adjust the composition.
-
-## Contrast
-Contrast is any noticeable difference between elements on the screen. It can be a difference of size, color, brightness, etc. Why is it important? Because a picture without contrast looks either boring or cluttered. Viewers don't know where to look at, and get confused about what's the point of the video. Contrast can guide viewers into looking at the interesting parts of the image.
-Here I'll explain a few useful examples.
-Color contrast: 
-Depth contrast: Even though images are essentially 2D data, you can make viewers feel depth using certain techniques. One of the most basic ones is drop shadow. In photoshop you can
-Brightness contrast: 
-
-## Color Scheme
 
 # Misc. Tips
 Resolution
