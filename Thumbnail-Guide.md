@@ -58,12 +58,27 @@ There are several websites that offer stock images for free without any attribut
 
 * Texturelabs: https://texturelabs.org/
 
-## Removing background
+## 2. Removing background
 
-Skip this step if you have transparent avatar images or you don't need to remove the background. There are several ways to do it depending on the background. These videos are helpful:
-- a
+Skip this step if you have transparent avatar images or you don't need to remove the background. There are several ways to do it depending on the background. This step-by-step tutorial video is very helpful if you're new to photoshop:
+- https://youtu.be/8nk1KkLn3CM
 
-# Fixing a bad thumbnail
+What I usually do is:
+1. If the background is a solid color, open the color range tool, pick the background color, tick the "invert" checkbox and adjust the fuzziness so that the noises around the subject go away. Otherwise, use the quick selection tool.
+1. Create a layer mask from the selection.
+1. Open the "Select and Mask" dialog, set "Radius" to like 2px, "smooth" to 1 or 2, and adjust "shift edge" to remove fringes.
+1. Manually fine tune the layer mask by painting it with brush tool.
+1. If the bg color is leaking inside the subject (which is often the case when the bg is colored (like green)), create a new layer above as a clipping mask, change the blending mode to "color", and paint over those areas with appropriate colors (use eye dropper to pick colors).
+
+## 3. Compositing
+
+This is the most important step, though there are no "steps" to follow. There are many ways to put things together so use your creativity to create a great thumbnail. If you have no idea, try mimicking thumbnails created by other clippers. Here are some examples of channels that I think have good thumbnails.
+- kiri: https://www.youtube.com/channel/UC6tQJkSjDXB0Mg8jJwaBI3Q
+- shimobe sub: https://www.youtube.com/channel/UCQgCB8g7Ed6Tmy1P7bEZxGQ
+- yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ
+- and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ
+
+# Common mistakes and how to fix them
 Let's take a look at an typical (made-up) example of bad thumbnails. It has a screencap of the original stream on the background and a title text on it. Ars is cute.
 
 ## Size
