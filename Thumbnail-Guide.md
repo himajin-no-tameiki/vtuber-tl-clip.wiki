@@ -1,7 +1,5 @@
 # Intro 
-Creating a good thumbnail is not a trivial task. When you make one for the first time, it looks awful but you can't really tell why. I'm in no way proficient in graphics design in general, but I learned a lot in the last 10 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I can tell you that learning a few editing techniques/tips can make your thumbnails look 10 times better. 
-
-Sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
+Creating a good thumbnail is not easy. I'm in no way proficient in graphics design in general, but I learned a lot in the last 12 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I believe that learning a few editing techniques/tips can make your thumbnails look 10 times better. But sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
 
 Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use an amazing free clone called [Photopea](https://www.photopea.com/). The general ideas apply to any image editing software as well.
 
@@ -111,8 +109,9 @@ What's important here? It's the well and Ars!
 
 There are numerous ways to make contrast, but one easy way to 
 
-# General Tips
+# Advanced Tips to level it up
 
+## Color correcting
 
 # Misc. Tips
 Resolution
