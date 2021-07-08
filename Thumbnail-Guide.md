@@ -86,20 +86,30 @@ When you browse through videos on YT, most people spend only a few seconds, or e
 You have to design the thumbnail in a way that draws viewers' attention to the important parts. Don't make them blend in with the background, make them **stand out**. There are many ways to make things stand out like using outlines, drop shadows, making contrast between subjects and the bg in terms of color, brightness, etc.
 
 # Common mistakes and how to fix them
-Let's take a look at an typical (made-up) example of bad thumbnails. It has a screencap of the original stream on the background and a title text on it. Ars is cute.
+Let's take a look at an typical (made-up) example of bad thumbnails. This has a screencap of Ars's Minecraft stream on the background and a text on it.  Ars is cute.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail1.png]]
+
+## Text color
+
+The first thing you notice is that the text is hard to read. Why? Because its color is very similar to that of the bg. You can simply change the color to fix the problem.
+
+Alright, now I changed the text color to light green which contrasts a lot from the bg.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail2.png]]
 
 ## Size
-The first thing I wanna change is the size of the text. Why?
-While making a thumbnail in an editor, you can easily forget that YT thumbnails are shown in a pretty small size on the screen, be it mobile or PC. So you should keep asking yourself, does it look good in a small size?
-For my channel, nearly 70% of the viewers watch my videos on mobile, so it makes a lot of sense for me to optimize for mobile.
+The next thing you wanna change is the size of the text. 
+While making a thumbnail in an editor, you can easily forget that YT thumbnails are shown in a very small size on the screen, especially on PC. So you should constantly check if things are big enough.
 
 For example on my android phone, the YT app shows thumbnails in a fairly big size on home screen like below. But they're still small in the absolute size.
 
 In contrast, on my 23-inch 1080p PC monitor, thumbnails are shown in a little larger (absolute) size, but in a lot lower DPI, as shown below. If you care a lot about PC users, you have to keep in mind that a lot of details in the image will be lost due to the low DPI.
-So, let's make the text bigger!
+
+So, let's make the text bigger
 
 I increased the thickness as well as the size, because a thicker text generally looks better as a title. 
-Yes, this looks 10x better, but still far from eye-pleasing…
+Though this looks 10x better, it's still far from eye-pleasing…
 
 ## Focus
 
