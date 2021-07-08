@@ -16,10 +16,10 @@ Avatar images can be tricky to get and also most of them are not in a transparen
 - Official websites
   * Often in png format but limited
 - Streams
-  * Pause the stream, go into the fullscreen mode, and then take a screenshot
-  * 
+  * Pause the stream, go into the fullscreen mode, and then take a screenshot (make sure to set the video quality to the highest available)
   * On Windows, there's a handy keyboard shortcut (`Win + Shift + S`) for capturing a specific region of the screen
-  * Best source if you want a specific face expression, though you have to manually remove the background (新衣装 (new outfit reveal) streams are a good source because they often show them on a green background). Make sure to set the video quality to the highest available before you screen-capture (Even if it's already the highest, YT often shows a lower res until you explicitly choose the highest).
+  * Best source if you want a specific face expression, though you have to manually remove the background
+  * 新衣装 (new outfit reveal) streams are a good source because they often show the outfit on a green background which is relatively easy to remove
 - Official tweets
   * Sometimes png, but mostly jpg that you have to remove the background. Usually have a high resolution.
 
