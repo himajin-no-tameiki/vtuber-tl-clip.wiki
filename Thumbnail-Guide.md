@@ -110,6 +110,10 @@ Now add an outer glow effect! (Layer -> Layer Style, or the "fx" button on the b
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/axolotl_glow.png]]
 
+It still looks dull, so I'll apply adjustment layers to make it pop. Curves adjustment layer to brighten it up, and Hue/Saturation adjustment layer to make it more saturated.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/axolotl_bright.png]]
+
 ## Size
 
 The next thing you wanna change is the size of things. 
