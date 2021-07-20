@@ -82,7 +82,7 @@ There are two basic rules to make a good-looking thumbnail; simplicity, and sepa
 ### Simplicity
 When you browse through videos on YT, most people spend only a few seconds, or even less than a second on looking at each thumbnail. We are lazy and ignore details. The whole point of a thumbnail is to convey what the video is about. So keep it simple.
 
-### Separation
+### Focus
 You have to design the thumbnail in a way that draws viewers' attention to the important parts. Don't make them blend in with the background, make them **stand out**. There are many ways to make things stand out like using outlines, drop shadows, making contrast between subjects and the bg in terms of color, brightness, etc.
 
 # Common mistakes and how to fix them
@@ -98,26 +98,24 @@ Alright, now I changed the text color to light green which contrasts a lot from 
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail2.png]]
 
-## Size
-The next thing you wanna change is the size of the text. 
-While making a thumbnail in an editor, you can easily forget that YT thumbnails are shown in a very small size on the screen, especially on PC. So you should constantly check if things are big enough.
-
-For example on my android phone, the YT app shows thumbnails in a fairly big size on home screen like below. But they're still small in the absolute size.
-
-In contrast, on my 23-inch 1080p PC monitor, thumbnails are shown in a little larger (absolute) size, but in a lot lower DPI, as shown below. If you care a lot about PC users, you have to keep in mind that a lot of details in the image will be lost due to the low DPI.
-
-So, let's make the text bigger
-
-I increased the thickness as well as the size, because a thicker text generally looks better as a title. 
-Though this looks 10x better, it's still far from eye-pleasing…
-
 ## Focus
 
-One of the reasons it looks boring is that there's no focus. A well, a wall, fences, trees, HUD, Ars… there are a lot of things on the screen, but none of them really sticks out (maybe Ars). This makes viewers confused as to where to look at. Unless everything is equally important (which is rare), you have to make the important things stand out, or in other words, create contrast.
+It looks still boring. One of the reasons is that there's no focus. You wanna draw viewers' attention to the axolotl (and maybe Ars), but it's dark and blending with the sea on the background. You wanna introduce some contrast to make the animal stand out.
 
-What's important here? It's the well and Ars!
+There are infinite ways to achieve that, but here I'm gonna make it glow. Duplicate the bg layer (ctrl-J), select the axolotl with quick selection tool, and create a layer mask from that selection (the circle-in-rectangle button on the bottom right of the Layers panel). Now you isolated the fish into a new layer.
 
-There are numerous ways to make contrast, but one easy way to 
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/isolate_axolotl.png]]
+
+Now add an outer glow effect! (Layer -> Layer Style, or the "fx" button on the bottom right of the Layers panel) Tweak the parameters as you like.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/axolotl_glow.png]]
+
+## Size
+
+The next thing you wanna change is the size of things. 
+While making a thumbnail in an editor, you can easily forget that YT thumbnails are shown in a very small size on the screen, especially on PC. So you should constantly check if things are big enough.
+
+Right now, everything looks small. So, let's make them bigger.
 
 # Advanced Tips to level it up
 
