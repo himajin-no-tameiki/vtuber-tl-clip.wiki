@@ -72,9 +72,9 @@ What I usually do is:
 
 This is the most important step, though there are no "steps" to follow. There are many ways to put things together so use your creativity to create a great thumbnail. If you have no idea, try mimicking thumbnails created by other clippers. Here are some examples of channels that I think have good thumbnails.
 - NIJISANJI English Official: https://www.youtube.com/channel/UC-JSeFfovhNsEhftt1WHMvg (simple yet effective)
+- yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ (memey, eye-catching)
 - kiri: https://www.youtube.com/channel/UC6tQJkSjDXB0Mg8jJwaBI3Q (clean and eye-pleasing)
 - shimobe sub: https://www.youtube.com/channel/UCQgCB8g7Ed6Tmy1P7bEZxGQ (pop, eye-catching)
-- yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ (memey, eye-catching)
 - and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ (messy (lol))
 
 There are two basic rules to make a good-looking thumbnail; simplicity, and separation.
@@ -141,3 +141,7 @@ At this point, it looks good!
 I think most people choose colors (hue) randomly or based on your preference, but if you wanna make an even better composition, you might wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triadic" color scheme because I like to use two or three colors to create a contrast. The website below is useful for choosing one. 
 
 - https://www.canva.com/colors/color-wheel/
+
+I recommend this video to learn more about using colors. It's informative and shows a lot of examples.
+
+- https://youtu.be/Qj1FK8n7WgY
