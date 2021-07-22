@@ -131,11 +131,3 @@ So let's make the subjects bigger. I'll first duplicate the bg, make the bottom 
 Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add a lot of white lines towards the axolotl to make it stand out even more.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail6.png]]
-
-# Advanced Tips to level it up
-
-## Color correcting
-
-# Misc. Tips
-Resolution
-YT thumbnails are at maximum shown in 1280x720, so for maximum quality, you should create ones in 1280x720 or bigger.
