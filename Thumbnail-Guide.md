@@ -64,7 +64,7 @@ Skip this step if you have transparent avatar images or you don't need to remove
 What I usually do is:
 1. If the background is a solid color, open the color range tool, pick the background color, tick the "invert" checkbox and adjust the fuzziness so that the noises around the subject go away. Otherwise, use the quick selection tool.
 1. Create a layer mask from the selection.
-1. Open the "Select and Mask" dialog, set "Radius" to like 2px, "smooth" to 1 or 2, and adjust "shift edge" to remove fringes.
+1. Open the "Select and Mask" dialog and tweak "Radius", "smooth", and "shift edge" to remove fringes.
 1. Manually fine tune the layer mask by painting it with brush tool.
 1. If the bg color is leaking inside the subject (which is often the case when the bg is colored (like green)), create a new layer above as a clipping mask, change the blending mode to "color", and paint over those areas with appropriate colors (use eye dropper to pick colors).
 
