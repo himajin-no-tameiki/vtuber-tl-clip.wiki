@@ -128,6 +128,16 @@ So let's make the subjects bigger. I'll first duplicate the bg, make the bottom 
 
 ## Final touch
 
-Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add a lot of white lines towards the axolotl to make it stand out even more.
+Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add white lines towards the axolotl to make it stand out even more (I used "Vector 169" from [this page](https://texturelabs.org/?ct=364&pg=1)).
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail6.png]]
+
+At this point, it looks good!
+
+# Advanced tips
+
+## Color scheme
+
+I think most people choose colors (hue) randomly or based on your preference, but if you wanna make an even better composition, you might wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triadic" color scheme because I like to use two or three colors to create a contrast. The website below is useful for choosing one. 
+
+- https://www.canva.com/colors/color-wheel/
