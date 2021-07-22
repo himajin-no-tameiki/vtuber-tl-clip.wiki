@@ -102,7 +102,7 @@ Alright, now I changed the text color to light green which contrasts a lot from 
 
 It looks still boring. One of the reasons is that there's no focus. You wanna draw viewers' attention to the axolotl (and maybe Ars), but it's dark and blending with the sea on the background. You wanna introduce some contrast to make the animal stand out.
 
-There are infinite ways to achieve that, but here I'm gonna make it glow. Duplicate the bg layer (ctrl-J), select the axolotl with quick selection tool, and create a layer mask from that selection (the circle-in-rectangle button on the bottom right of the Layers panel). Now you isolated the fish into a new layer.
+There are infinitely many ways to achieve that, but here I'm gonna make it glow. Duplicate the bg layer (ctrl-J), select the axolotl with quick selection tool, and create a layer mask from that selection (the circle-in-rectangle button on the bottom right of the Layers panel). Now you isolated the fish into a new layer.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/isolate_axolotl.png]]
 
@@ -110,16 +110,27 @@ Now add an outer glow effect! (Layer -> Layer Style, or the "fx" button on the b
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/axolotl_glow.png]]
 
-It still looks dull, so I'll apply adjustment layers to make it pop. Curves adjustment layer to brighten it up, and Hue/Saturation adjustment layer to make it more saturated.
+It still looks dull, so I'll apply adjustment layers on it to make it pop. Curves adjustment layer to brighten it up, and Hue/Saturation adjustment layer to make it more saturated. Note that you have to turn on "clipping mask" (right click a layer -> "Create clipping mask") for these adjustment layers so that they only affect the axolotl.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/axolotl_bright.png]]
 
 ## Size
 
-The next thing you wanna change is the size of things. 
-While making a thumbnail in an editor, you can easily forget that YT thumbnails are shown in a very small size on the screen, especially on PC. So you should constantly check if things are big enough.
+The next thing you wanna change is the size of things. Right now the subjects (the axolotl and Ars) stand out to some extent but they're too small.
 
-Right now, everything looks small. So, let's make them bigger.
+Imagine it's put on the home page of YouTube like below. You can see how boring and awkward this thumbnail looks in a small size. You can easily forget while working in an image editing software, that a thumbnail is meant to be shown in a small size. So I recommend to constantly zoom out to check how your thumbnail would look in the size YouTube shows it in.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail4.png]]
+
+So let's make the subjects bigger. I'll first duplicate the bg, make the bottom one zoom up into the axolotl, and the other into Ars with a layer mask so that it only shows Ars. You can use free transform (ctrl-T) to scale up/down layers.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail5.png]]
+
+## Final touch
+
+Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add a lot of white lines towards the axolotl to make it stand out even more.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail6.png]]
 
 # Advanced Tips to level it up
 
