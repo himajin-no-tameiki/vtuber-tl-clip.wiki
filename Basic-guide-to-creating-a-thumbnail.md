@@ -16,11 +16,11 @@ Avatar images can be tricky to get and also most of them are not in a transparen
 - Official websites
   * Often in png format but the amount is limited
 - Streams
-    * On Windows 10, there's a handy keyboard shortcut (`Win + Shift + S`) for capturing a specific region of the screen
-    * On Mac, it seems you can do the same with `Shift + Command + 4` but I've never tried
   * Best source if you want a specific face expression, though you have to manually remove the background
   * 新衣装 (new outfit reveal) streams are a good source because they often show the outfit on a green background which is relatively easy to remove
   * Make sure to set the video quality to the highest available, pause the stream, go into the fullscreen mode if necessary (YouTube shows the video in 720p size (1280x720) by default (non-theater mode) when the browser window's size is 1920x1080), and then take a screenshot
+    * On Windows 10, there's a handy keyboard shortcut (`Win + Shift + S`) for capturing a specific region of the screen
+    * On Mac, it seems you can do the same with `Shift + Command + 4` but I've never tried
 - Official tweets
   * Sometimes png, but mostly jpg that you have to remove the background. Usually have a high resolution.
 
