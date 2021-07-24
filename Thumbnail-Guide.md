@@ -83,10 +83,12 @@ There are two basic rules to make a good-looking thumbnail; simplicity, and sepa
 When you browse through videos on YT, most people spend only a few seconds, or even less than a second on looking at each thumbnail. We are lazy and ignore details. The whole point of a thumbnail is to convey what the video is about. So keep it simple.
 
 ### Focus
-You have to design the thumbnail in a way that draws viewers' attention to the important parts. Don't make them blend in with the background, make them **stand out**. There are many ways to make things stand out like using outlines, drop shadows, making contrast between subjects and the bg in terms of color, brightness, etc.
+You have to design the thumbnail in a way that draws viewers' attention to the important parts. Don't make them blend in with the background, make them **stand out**. There are many ways to make things stand out like using outlines, drop shadows, making contrast between subjects and the bg in terms of color, brightness, etc. Below are some examples of how to create contrast.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/separation_techniques.png]]
 
 # Common mistakes and how to fix them
-Let's take a look at an typical (made-up) example of bad thumbnails. This has a screencap of Ars's Minecraft stream on the background and a text on it.  Ars is cute.
+Let's take a look at an typical (made-up) example of bad thumbnails. This is just a screencap of Ars's Minecraft stream with a text slapped on it. Ars is cute.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail1.png]]
 
@@ -102,7 +104,7 @@ Alright, now I changed the text color to light green which contrasts a lot from 
 
 It looks still boring. One of the reasons is that there's no focus. You wanna draw viewers' attention to the axolotl (and maybe Ars), but it's dark and blending with the sea on the background. You wanna introduce some contrast to make the animal stand out.
 
-There are infinitely many ways to achieve that, but here I'm gonna make it glow. Duplicate the bg layer (ctrl-J), select the axolotl with quick selection tool, and create a layer mask from that selection (the circle-in-rectangle button on the bottom right of the Layers panel). Now you isolated the fish into a new layer.
+As I explained earlier, there are many ways to achieve that. Here I'll make it glow. Duplicate the bg layer (ctrl-J), select the axolotl with quick selection tool, and create a layer mask from that selection (the circle-in-rectangle button on the bottom right of the Layers panel). Now you isolated the fish into a new layer.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/isolate_axolotl.png]]
 
