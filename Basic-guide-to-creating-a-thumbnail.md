@@ -76,7 +76,7 @@ This is the most important step, though there are no "steps" to follow. There ar
 - yamete kudasubs: https://www.youtube.com/channel/UChKhK5VrB_Ve6tqzp-OCNvQ (memey, eye-catching)
 - kiri: https://www.youtube.com/channel/UC6tQJkSjDXB0Mg8jJwaBI3Q (clean and eye-pleasing)
 - shimobe sub: https://www.youtube.com/channel/UCQgCB8g7Ed6Tmy1P7bEZxGQ (pop, eye-catching)
-- and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ (messy (lol))
+- and maybe my own channel: https://www.youtube.com/channel/UCtKVNhj4phqYXnvnEh7YMuQ (ignore early videos lol)
 
 There are two basic rules to make a good-looking thumbnail; simplicity, and separation.
 
