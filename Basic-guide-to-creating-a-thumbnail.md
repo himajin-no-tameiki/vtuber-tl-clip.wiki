@@ -141,18 +141,20 @@ At this point, it looks good!
 
 ## Color scheme
 
-If you wanna make your composition even more eye-pleasing, you wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triad" color scheme because I like to use two or three colors to create a contrast. The website below is useful for choosing one. 
+If you wanna make your composition even more eye-pleasing, you wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triad" color scheme because more than three colors might be too much. The website below is useful for choosing a color scheme. 
 
 - Adobe Color: https://color.adobe.com/create/color-wheel
 
-I recommend this video to learn more about color schemes. It's informative and shows a lot of examples.
+I recommend this video to learn more about color schemes. It's informative and has a lot of examples.
 
 - Understanding Color: https://youtu.be/Qj1FK8n7WgY
 
-For the example above, the colors kind of match this triad color scheme below.
+For our example thumbnail, the colors kind of match this triad color scheme below.
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/colorscheme.png]]
 
-But the blue color of the sea doesn't really match any of these. So for example I can remove the background entirely and put a cyan stripe background like below (I used "Vector 213" again from texturelabs.com).
+But the blue color of the sea doesn't really match any of these colors. So, for example I can remove the background entirely and put a cyan stripe background like below (I used "Vector 213" again from texturelabs.com).
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail7.png]]
+
+Looks nice, doesn't it?
