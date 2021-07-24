@@ -1,7 +1,7 @@
 # Intro 
 Creating a good thumbnail is not easy. I'm in no way proficient in graphics design in general, but I learned a lot in the last 12 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I believe that learning a few editing techniques/tips can make your thumbnails look 10 times better. But sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
 
-Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use an amazing free clone called [Photopea](https://www.photopea.com/). The general ideas apply to any image editing software as well.
+Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use [Photopea](https://www.photopea.com/) which is a browser based photoshop-like editor but it doesn't all features of photoshop (like Select and Mask dialog) so I still recommend photoshop. The general ideas apply to any other image editor as well.
 
 # Getting started
 
@@ -64,7 +64,7 @@ Skip this step if you have transparent avatar images or you don't need to remove
 What I usually do is:
 1. If the background is a solid color, open the color range tool, pick the background color, tick the "invert" checkbox and adjust the fuzziness so that the noises around the subject go away. Otherwise, use the quick selection tool.
 1. Create a layer mask from the selection.
-1. Open the "Select and Mask" dialog and tweak "Radius", "smooth", and "shift edge" to remove fringes.
+1. Open the "Select and Mask" dialog and tweak "Radius", "smooth", and "shift edge" to remove fringes (Note that Photopea doesn't have this feature).
 1. Manually fine tune the layer mask by painting it with brush tool.
 1. If the bg color is leaking inside the subject (which is often the case when the bg is colored (like green)), create a new layer above as a clipping mask, change the blending mode to "color", and paint over those areas with appropriate colors (use eye dropper to pick colors).
 
@@ -128,7 +128,7 @@ So let's make the subjects bigger. I'll first duplicate the bg, make the bottom 
 
 ## Final touch
 
-Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add white lines towards the axolotl to make it stand out even more (I used "Vector 169" from [this page](https://texturelabs.org/?ct=364&pg=1)).
+Finally, I'll add a few effects to make the image prettier. Again, there's no limit as to what you can do, but as an example, I'll add an outer glow to Ars too, add an exclamation mark to concisely represent her emotion, add a few strokes to the title text so that it looks nicer, add white lines towards the axolotl to make it stand out even more (I used "Vector 169" from [this page](https://texturelabs.org/?ct=364&pg=1) on texturelabs.com. Also applied a color overlay layer style to change its color).
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail6.png]]
 
@@ -138,10 +138,18 @@ At this point, it looks good!
 
 ## Color scheme
 
-I think most people choose colors (hue) randomly or based on your preference, but if you wanna make an even better composition, you might wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triadic" color scheme because I like to use two or three colors to create a contrast. The website below is useful for choosing one. 
+If you wanna make your composition even more eye-pleasing, you wanna use a **color scheme**, which is a combination of colors that is known to play nicely together. I like to use a "complementary" or "triad" color scheme because I like to use two or three colors to create a contrast. The website below is useful for choosing one. 
 
-- https://www.canva.com/colors/color-wheel/
+- Adobe Color: https://color.adobe.com/create/color-wheel
 
-I recommend this video to learn more about using colors. It's informative and shows a lot of examples.
+I recommend this video to learn more about color schemes. It's informative and shows a lot of examples.
 
-- https://youtu.be/Qj1FK8n7WgY
+- Understanding Color: https://youtu.be/Qj1FK8n7WgY
+
+For the example above, the colors kind of match this triad color scheme below.
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/colorscheme.png]]
+
+But the blue color of the sea doesn't really match any of these. So for example I can remove the background entirely and put a cyan stripe background like below (I used "Vector 213" again from texturelabs.com).
+
+[[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail7.png]]
