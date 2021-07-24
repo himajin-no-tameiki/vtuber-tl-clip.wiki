@@ -1,7 +1,7 @@
 # Intro 
 Creating a good thumbnail is not easy. I'm in no way proficient in graphics design in general, but I learned a lot in the last 12 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I believe that learning a few editing techniques/tips can make your thumbnails look 10 times better. But sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
 
-Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use [Photopea](https://www.photopea.com/) which is a free browser based photoshop-like editor but it doesn't have all the features of photoshop (like Select and Mask dialog). I still recommend photoshop because it allows you to edit non-destructively, though the general ideas apply to any other image editors as well.
+Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use [Photopea](https://www.photopea.com/) which is a free browser based photoshop-like editor but it doesn't have all the features of photoshop (like Select and Mask dialog). I recommend photoshop over other kinds of editors because it allows you to edit non-destructively, though the general ideas apply to any other image editors as well.
 
 # Getting started
 
