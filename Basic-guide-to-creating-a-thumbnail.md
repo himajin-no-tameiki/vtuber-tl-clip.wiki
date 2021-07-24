@@ -14,7 +14,7 @@ Before you start working on anything, you have to get image assets that you wann
 Avatar images can be tricky to get and also most of them are not in a transparent (png) format. There are mainly three sources to get them from:
 
 - Official websites
-  * Often in png format but limited (one image per liver)
+  * Often in png format but the amount is limited
 - Streams
     * On Windows 10, there's a handy keyboard shortcut (`Win + Shift + S`) for capturing a specific region of the screen
     * On Mac, it seems you can do the same with `Shift + Command + 4` but I've never tried
