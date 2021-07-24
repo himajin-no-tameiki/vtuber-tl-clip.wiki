@@ -1,7 +1,8 @@
 # Intro 
-Creating a good thumbnail is not easy. I'm in no way proficient in graphics design in general, but I learned a lot in the last 12 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I believe that learning a few editing techniques/tips can make your thumbnails look 10 times better. But sadly a lot of clippers make little effort to make good-looking thumbnails. Hopefully you won't be one of them after reading this article.
 
-Note: The focus of this article is to create a nice-looking thumbnail, not a click-baity one or a one that generates more views. Also, in this article, I'll use **Photoshop**. If you don't have it, you can use [Photopea](https://www.photopea.com/) which is a free browser based photoshop-like editor but it doesn't have all the features of photoshop (like Select and Mask dialog). I recommend photoshop over other kinds of editors because it allows you to edit non-destructively, though the general ideas apply to any other image editors as well.
+In this article I'll explain how to create a thumbnail for a Vtuber clip. I'm in no way proficient in graphics design, but I learned a lot in the last 12 months creating thumbnails and watching various tutorial videos on photoshop, graphics design, etc. And I believe that learning a few editing techniques/tips can make your thumbnails look 10 times better. Sadly many people make little effort to make good-looking thumbnails, so hopefully you won't be one of them after reading this.
+
+Note that the focus of this article is to create a good-looking thumbnail, not a click-baity one or a one that generates more views. Also, I'll use Photoshop here. If you don't have it, you can use [Photopea](https://www.photopea.com/) which is a free browser based photoshop-like editor but be aware that it doesn't have all the features of photoshop (like Select and Mask dialog). I recommend photoshop over other kinds of editors because it allows you to edit non-destructively, though the general ideas I explain here apply to any other image editors as well.
 
 # Getting started
 
@@ -40,10 +41,6 @@ Now you get a bit bigger image (1000px wide as of now).
 
 On a side note, I happen to run [a twitter account](https://twitter.com/NijisanjiAssets) that posts Nijisanji avatar images including transparent ones that I edited manually.
 
-### Fanarts
-
-DO NOT USE FANARTS WITHOUT PERMISSION. You MUST ask the artist if you can use it in your thumbnail, unless of course they allow it explicitly. It doesn't matter if your channel is monetized or not.
-
 ### General image assets
 There are several websites that offer stock images for free without any attribution requirements:
 
@@ -57,10 +54,14 @@ There are several websites that offer stock images for free without any attribut
 
 * Texturelabs: https://texturelabs.org/
 
+### Fanarts
+
+DO NOT USE FANARTS WITHOUT PERMISSION. You MUST ask the artist if you can use it in your thumbnail, unless they allow it explicitly. It doesn't matter if your channel is monetized or not.
+
 ## 2. Removing background
 
 Skip this step if you have transparent avatar images or you don't need to remove the background. There are several ways to do it depending on the background. This step-by-step tutorial video is very helpful if you're new to photoshop:
-- https://youtu.be/8nk1KkLn3CM
+- Precisely Cut Out Hair Using Color Range in Photoshop!: https://youtu.be/8nk1KkLn3CM
 
 What I usually do is:
 1. If the background is a solid color, open the color range tool, pick the background color, tick the "invert" checkbox and adjust the fuzziness so that the noises around the subject go away. Otherwise, use the quick selection tool.
