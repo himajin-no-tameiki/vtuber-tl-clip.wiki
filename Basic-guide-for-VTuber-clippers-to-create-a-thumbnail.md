@@ -160,3 +160,8 @@ But the blue color of the sea doesn't really match any of these colors. So, for 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/ars_thumbnail7.png]]
 
 Looks nice, doesn't it?
+
+## Changelog
+
+- 2021/08/25: Fix wording/grammar errors (Huge thanks to @chicken_onigiri for proofreading!)
+- 2021/07/25: Initial release
