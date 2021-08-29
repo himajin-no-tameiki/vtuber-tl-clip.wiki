@@ -90,6 +90,10 @@ You have to design the thumbnail in a way that draws viewers' attention to the i
 
 [[https://github.com/himajin-no-tameiki/vtuber-tl-clip/blob/main/separation_techniques.png]]
 
+To learn more about composition, check out this great video by Blender Guru. 
+
+- Understanding Composition: https://youtu.be/O8i7OKbWmRM
+
 # Common mistakes and how to fix them
 Let's take a look at typical examples of bad thumbnails. This is just a screencap of Ars's Minecraft stream with text slapped on it. Ars is cute.
 
