@@ -1,3 +1,1 @@
-Welcome to the vtuber-tl-clip wiki!
-
-See the page list on the right
+Moved to the [repository code](https://github.com/himajin-no-tameiki/vtuber-tl-clip)!
